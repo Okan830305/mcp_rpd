@@ -1,0 +1,5 @@
+Caso 1:
+auditar_calidad_rdp gln="7707269600011"
+
+Caso 2:
+Hola, necesito saber si la última ejecución del cliente 7707269600011 tuvo algún problema con los archivos. Por favor revisa el historial y valida los detalles.
